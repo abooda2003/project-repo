@@ -1,0 +1,7 @@
+on: 
+  push:
+   branches: ['feat-*','fix-*']
+   paths: ['checkout-service-app/**']
+  pull_request: 
+    branches: ['main']
+    paths: ['checkout-service-app/**']
